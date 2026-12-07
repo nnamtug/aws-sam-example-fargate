@@ -1,5 +1,5 @@
 # Dockerfile
-FROM alpine:3.24.3
+FROM alpine:3.25.0
 
 # Minimal footprint; OpenSSL provides the 'speed' command we need
 RUN apk add --no-cache openssl
